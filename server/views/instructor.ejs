@@ -1,0 +1,14 @@
+<%- include("layout", { body: `
+<h2>Instructor Configuration</h2>
+<p><strong>Course:</strong> ${context.title || "Unknown"}</p>
+
+<p>Available critique lenses (pilot):</p>
+
+<ul>
+  ${lenses.map(l => `<li><strong>${l.title}</strong> — ${l.description}</li>`).join("")}
+</ul>
+
+<p><em>
+This pilot does not modify Canvas grading or submissions.
+</em></p>
+` }) %>

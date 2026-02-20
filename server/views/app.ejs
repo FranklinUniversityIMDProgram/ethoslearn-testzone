@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>EthosLearn Workspace</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+
+  <header class="top-bar">
+    <div>
+      <h1><%= user.context.title %></h1>
+      <p class="assignment-title"><%= user.resource.title %></p>
+    </div>
+    <div class="user-info">
+      <span><%= user.name %></span>
+    </div>
+  </header>
+
+  <div class="layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h3>Assignment Context</h3>
+      <p><strong>Course ID:</strong><br> <%= user.context.id %></p>
+      <p><strong>Assignment ID:</strong><br> <%= user.resource.id %></p>
+
+      <hr>
+
+      <h3>Ethical Framework</h3>
+      <select>
+        <option>Utilitarianism</option>
+        <option>Deontology</option>
+        <option>Virtue Ethics</option>
+        <option>Care Ethics</option>
+      </select>
+    </aside>
+
+    <!-- Main Workspace -->
+    <main class="workspace">
+      <section class="panel">
+        <h2>Planning Notes</h2>
+        <textarea placeholder="Outline your ethical reasoning here..."></textarea>
+      </section>
+
+      <section class="panel">
+        <h2>Ethical Moves</h2>
+        <div class="moves">
+          <div class="move-card">Identify Stakeholders</div>
+          <div class="move-card">Clarify Moral Conflict</div>
+          <div class="move-card">Apply Ethical Framework</div>
+          <div class="move-card">Consider Counterarguments</div>
+          <div class="move-card">Reflect on Consequences</div>
+        </div>
+      </section>
+
+      <button class="save-btn">Save Draft</button>
+    </main>
+
+  </div>
+
+</body>
+</html>

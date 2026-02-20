@@ -1,0 +1,200 @@
+EthosLearn Canonical Meta-Layer
+(vCore — Above Version 3)
+This document supersedes no implementation documents.
+It defines the non-negotiable architecture that all versions must conform to.
+
+Version 3 is an implementation of this Core.
+
+Future versions must also conform.
+
+I. Foundational Identity
+EthosLearn is a structured AI learning boundary system.
+
+It exists to ensure AI supports human cognition without replacing it.
+
+It does not optimize output.
+
+It structures process.
+
+II. The Structural Problem EthosLearn Solves
+Unstructured AI collapses cognitive stages.
+
+Without boundaries, AI allows students to:
+
+Skip planning
+Skip struggle
+Skip authorship
+Skip evaluation
+Skip reflection
+EthosLearn restores phase separation.
+
+It reintroduces friction where learning requires it.
+
+III. The Canonical Learning Boundary Model
+Every EthosLearn-supported task — regardless of discipline — must preserve four distinct phases:
+
+Phase 1 — Plan (AI Supported)
+Purpose:
+Clarify direction before execution.
+
+AI may:
+
+Clarify the task
+Generate guiding questions
+Surface constraints
+Suggest structure
+Identify risks
+Model evaluation criteria
+AI may not:
+
+Produce submission-ready work
+Generate completed artifacts
+Output:
+A structured planning artifact.
+
+Phase 2 — Execute (Human-Owned Zone)
+Purpose:
+Preserve authorship and cognitive effort.
+
+AI is:
+
+Disabled
+Structurally inaccessible
+Or tightly bounded according to instructor-defined policy
+This is the protected learning zone.
+
+The student performs the primary intellectual labor.
+
+If this boundary collapses, EthosLearn collapses.
+
+Phase 3 — Critique (AI Supported, Non-Substitutive)
+Purpose:
+Strengthen reasoning after authorship.
+
+AI may:
+
+Surface weaknesses
+Ask probing questions
+Test assumptions
+Check alignment
+Identify structural gaps
+AI may not:
+
+Rewrite
+Improve style
+Optimize voice
+Replace sections
+Assign grades
+Evaluate quality
+Output:
+Observations and questions — not replacements.
+
+Phase 4 — Reflect & Disclose (Required)
+Purpose:
+Convert tool use into metacognitive learning.
+
+Students must articulate:
+
+Where their thinking evolved
+How AI influenced reasoning
+What remained fully their own
+System generates structured disclosure summary.
+
+No submission proceeds without reflection.
+
+IV. Non-Negotiable Constraints
+These define EthosLearn across all implementations.
+
+AI never generates submission-ready artifacts.
+The execution phase is structurally protected.
+AI outputs are advisory, not substitutive.
+Instructor authority defines AI permissions.
+AI use is transparent and documented.
+EthosLearn is additive to institutional systems.
+Canvas (or LMS) remains system of record.
+Any system violating these is not EthosLearn.
+
+V. Discipline-Agnostic Scope
+The Canonical Model applies to any cognitively complex task including:
+
+Writing
+Coding
+Data analysis
+Design
+Modeling
+Strategic planning
+Case analysis
+Engineering workflows
+Creative production
+Writing is an implementation instance, not the category.
+
+VI. Product Identity Boundaries
+EthosLearn is not:
+
+A chat interface
+A drafting assistant
+A content generator
+A plagiarism detector
+A grading engine
+A universal AI enforcer
+EthosLearn is:
+
+A phase-boundary system
+A structured AI orchestration layer
+A policy operationalizer
+A reflection enforcer
+A learning integrity architecture
+VII. Relationship to Version 3
+Version 3 defines:
+
+Canvas integration
+Planning → Word → Critique flow
+LTI deployment
+Production infrastructure
+Faculty activation models
+Version 3 is one instantiation of the Canonical Boundary Model.
+
+Future versions (coding mode, design mode, data mode, etc.) must still:
+
+Preserve phase separation
+Protect execution
+Prohibit AI substitution
+Require reflection
+Maintain instructor authority
+VIII. Architectural Implication
+All future feature proposals must answer:
+
+Does this preserve phase boundaries?
+
+If yes → eligible for implementation.
+If no → violates Canonical Meta-Layer.
+
+This protects EthosLearn from:
+
+Feature creep
+Market drift
+Writing-tool commodification
+Institutional misalignment
+IX. Governance Hierarchy
+EthosLearn Documentation Stack:
+
+Level 1 — Canonical Meta-Layer (vCore)
+Defines invariant structure.
+
+Level 2 — Versioned Implementation (e.g., Version 3)
+Defines current deployment architecture.
+
+Level 3 — Feature Modules
+Coding mode, faculty scan, department defaults, etc.
+
+Nothing at Level 2 or 3 may contradict Level 1.
+
+We are now structurally stable.
+
+You now have:
+
+A philosophical constitution
+A product identity boundary
+An expansion-safe abstraction
+A governance hierarchy
+From here, expansion into coding, design, or analytics will not dilute the core.

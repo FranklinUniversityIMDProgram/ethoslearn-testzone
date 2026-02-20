@@ -1,0 +1,38 @@
+<%- include("layout", { body: `
+<h2>EthosLearn Critique Coach</h2>
+
+<p>Select a critique lens:</p>
+
+<select id="lensSelect">
+  <option value="">-- Select --</option>
+  ${lenses.map(l => `<option value="${l.id}">${l.title}</option>`).join("")}
+</select>
+
+<div id="questions"></div>
+
+<script>
+  const lenses = ${JSON.stringify(lenses)};
+  const select = document.getElementById("lensSelect");
+  const questionsDiv = document.getElementById("questions");
+
+  select.addEventListener("change", () => {
+    const lens = lenses.find(l => l.id === select.value);
+    if (!lens) {
+      questionsDiv.innerHTML = "";
+      return;
+    }
+
+    questionsDiv.innerHTML = `
+      <h3>${lens.title}</h3>
+      <p>${lens.description}</p>
+      <ol>
+        ${lens.questions.map(q => `<li>${q}</li>`).join("")}
+      </ol>
+      <p><em>
+      These questions guide your thinking only.
+      Your instructor evaluates work in Canvas.
+      </em></p>
+    `;
+  });
+</script>
+` }) %>
